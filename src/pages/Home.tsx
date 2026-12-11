@@ -56,7 +56,7 @@ export function Home() {
                 
                 <div className="relative h-full w-full bg-white/80 glass rounded-3xl border border-slate-200/50 shadow-2xl p-8 lg:p-12 flex flex-col justify-center items-center text-center animate-float">
                   <div className="relative mb-10">
-                    <div className="w-56 h-56 mx-auto rounded-2xl bg-gradient-to-br from-steel-blue via-blue-600 to-amber-warm flex items-center justify-center shadow-xl relative overflow-hidden">
+                    <div className="w-48 h-48 mx-auto rounded-2xl bg-gradient-to-br from-steel-blue via-blue-600 to-amber-warm flex items-center justify-center shadow-xl relative overflow-hidden">
                       <div className="absolute inset-0 bg-white/10" />
                       <img 
                         src="/profile.jpg" 
@@ -64,11 +64,11 @@ export function Home() {
                         className="w-full h-full object-cover rounded-2xl"
                         onError={(e) => { const target = e.target as HTMLImageElement; target.style.display = 'none'; const svg = target.nextElementSibling as HTMLElement; if (svg) svg.style.display = 'flex'; }}
                       />
-                      <svg className="w-28 h-28 text-white relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" style={{ display: 'none' }}>
+                      <svg className="w-20 h-20 text-white relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" style={{ display: 'none' }}>
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                       </svg>
                     </div>
-                    <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 w-24 h-24 rounded-full bg-white border-4 border-steel-blue shadow-lg animate-float" style={{ animationDelay: '1s' }} aria-hidden="true">
+                    <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-white border-4 border-steel-blue shadow-lg animate-float" style={{ animationDelay: '1s' }} aria-hidden="true">
                       <div className="w-full h-full bg-gradient-to-br from-steel-blue to-amber-warm rounded-full flex items-center justify-center">
                         <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
