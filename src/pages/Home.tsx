@@ -79,7 +79,7 @@ export function Home() {
                   <h3 className="heading-2 mb-3">Imran Khan</h3>
                   <p className="body text-steel-blue font-medium mb-2">Construction Civil Engineer</p>
                   <p className="body-sm text-slate-base">{PERSONAL_DETAILS.location}</p>
-                  <div className="mt-8 flex flex-wrap justify-center gap-2">
+                  <div className="mt-8 flex items-center justify-center gap-4 text-center">
                     <Badge variant="primary" className="animate-slide-up delay-500">QatarEnergy Approved CV</Badge>
                     <Badge variant="accent" className="animate-slide-up delay-600">9+ Years Experience</Badge>
                     <Badge variant="success" className="animate-slide-up delay-700">Qatar &amp; Pakistan</Badge>
